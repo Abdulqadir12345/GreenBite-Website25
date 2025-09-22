@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GreenBite — Contact</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Primary">
+      <div class="site-title">
+        <img src="./assets/icons/logo.png" alt="GreenBite logo" class="logo" onerror="this.style.display='none'">
+        <span>GreenBite</span>
+      </div>
+      <div class="nav-links" role="menu">
+        <a href="./index.html" role="menuitem">Home</a>
+        <a href="./recipes.html" role="menuitem">Recipes</a>
+        <a href="./calculator.html" role="menuitem">Calculator</a>
+        <a href="./workout.html" role="menuitem">Workout</a>
+        <a href="./mindfulness.html" role="menuitem">Mindfulness</a>
+        <a href="./contact.html" role="menuitem">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Contact & Feedback</h1>
+
+    <!-- Contact Form -->
+    <form id="contact-form" class="grid form-grid card padded">
+      <label for="name">Name
+        <input id="name" required>
+      </label>
+      <label for="email">Email
+        <input id="email" type="email" required>
+      </label>
+      <label for="message">Message
+        <textarea id="message" rows="4" required></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary">Send</button>
+    </form>
+
+    <!-- FAQ Section -->
+    <section class="faq" role="list">
+      <article class="card" role="listitem">
+        <div class="p">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq1">What is GreenBite?</button></h3>
+          <div id="faq1" class="content" hidden>A simple wellness site for study purposes.</div>
+        </div>
+      </article>
+      <article class="card" role="listitem">
+        <div class="p">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq2">Do you track my data?</button></h3>
+          <div id="faq2" class="content" hidden>No. Feedback and newsletter emails are stored only in your browser (localStorage).</div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> GreenBite Wellness</p>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+  <script src="./js/contact.js"></script>
+</body>
+</html>

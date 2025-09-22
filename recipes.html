@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GreenBite — Recipes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Primary">
+      <div class="site-title">
+        <img src="./assets/icons/logo.png" alt="GreenBite logo" class="logo" onerror="this.style.display='none'">
+        <span>GreenBite</span>
+      </div>
+      <div class="nav-links" role="menu">
+        <a href="./index.html" role="menuitem">Home</a>
+        <a href="./recipes.html" role="menuitem">Recipes</a>
+        <a href="./calculator.html" role="menuitem">Calculator</a>
+        <a href="./workout.html" role="menuitem">Workout</a>
+        <a href="./mindfulness.html" role="menuitem">Mindfulness</a>
+        <a href="./contact.html" role="menuitem">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Healthy Recipes</h1>
+
+    <!-- Filters -->
+    <div class="filters card padded">
+      <label>
+        <span>Search</span>
+        <input id="search" type="text" placeholder="e.g. avocado">
+      </label>
+      <label>
+        <span>Meal</span>
+        <select id="meal-filter">
+          <option value="">All</option>
+          <option>Breakfast</option>
+          <option>Lunch</option>
+          <option>Dinner</option>
+          <option>Snack</option>
+        </select>
+      </label>
+      <label>
+        <span>Diet</span>
+        <select id="diet-filter">
+          <option value="">All</option>
+          <option>Vegetarian</option>
+          <option>High-Protein</option>
+          <option>Vegan</option>
+        </select>
+      </label>
+    </div>
+
+    <!-- Recipe cards -->
+    <div id="recipe-cards" class="grid recipes" aria-live="polite"></div>
+  </main>
+
+  <!-- Modal for details -->
+  <div id="recipe-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Recipe details">
+    <div class="box">
+      <span class="close" aria-label="Close">&times;</span>
+      <div class="modal-body"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> GreenBite Wellness</p>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+  <script src="./js/recipes.js"></script>
+</body>
+</html>

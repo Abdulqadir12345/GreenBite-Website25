@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GreenBite — Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Primary">
+      <div class="site-title">
+        <img src="./assets/icons/logo.png" alt="GreenBite logo" class="logo" onerror="this.style.display='none'">
+        <span>GreenBite</span>
+      </div>
+      <div class="nav-links" role="menu">
+        <a href="./index.html">Home</a>
+        <a href="./recipes.html">Recipes</a>
+        <a href="./calculator.html">Calculator</a>
+        <a href="./workout.html">Workout</a>
+        <a href="./mindfulness.html">Mindfulness</a>
+        <a href="./contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Calorie Calculator</h1>
+    <form id="calc-form" class="grid form-grid card padded">
+      <label>Age
+        <input id="age" type="number" min="10" required>
+      </label>
+      <label>Gender
+        <select id="gender">
+          <option>Male</option>
+          <option>Female</option>
+        </select>
+      </label>
+      <label>Height (cm)
+        <input id="height" type="number" min="100" required>
+      </label>
+      <label>Weight (kg)
+        <input id="weight" type="number" min="30" required>
+      </label>
+      <label>Activity
+        <select id="activity">
+          <option value="1.2">Sedentary (little exercise)</option>
+          <option value="1.375">Light (1–3 days/wk)</option>
+          <option value="1.55">Moderate (3–5 days/wk)</option>
+          <option value="1.725">Active (6–7 days/wk)</option>
+        </select>
+      </label>
+      <button type="submit" class="btn btn-primary">Calculate</button>
+    </form>
+
+    <div id="results" class="results card padded" style="margin-top:1rem"></div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> GreenBite Wellness</p>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+  <script src="./js/calculator.js"></script>
+</body>
+</html>
